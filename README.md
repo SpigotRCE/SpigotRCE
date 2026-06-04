@@ -1,4 +1,4 @@
-<img width="1238" height="260" alt="image" src="https://github.com/user-attachments/assets/49858aec-12ac-43f9-936b-271f53631151" />
+<img width="1873" height="624" alt="image" src="https://github.com/user-attachments/assets/928e12c0-0dbb-4c45-af80-fe5c6e1947a8" />
 
 # 💫 About Me:
 - 🔭 I’m currently working on [NebulaObfuscator](https://nebulaobf.dev/)<br>- 🌱 I’m currently learning **Java ASM, Fabric, Paper & Velocity API**<br>- 👨‍💻 All of my projects are available at [https://github.com/SpigotRCE/](https://github.com/SpigotRCE/)<br>- 💬 Ask me about **Fabric, Paper & Velocity**<br>- 📫 How to reach me **spigotrce@gmail.com**<br>- ⚡ Fun fact **I am shy & I HATE P2W**
