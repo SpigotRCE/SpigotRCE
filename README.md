@@ -1,5 +1,3 @@
-<img width="1873" height="624" alt="image" src="https://github.com/user-attachments/assets/928e12c0-0dbb-4c45-af80-fe5c6e1947a8" />
-
 # 💫 About Me:
 - 🔭 I’m currently working on [NebulaObfuscator](https://nebulaobf.dev/)<br>
 - 🌱 I’m currently learning **Java ASM, Fabric, Paper & Velocity API**<br>
