@@ -6,9 +6,6 @@
 - 📫 How to reach me **spigotrce@gmail.com**<br>
 - ⚡ Fun fact **I'm shy and have spent more hours debugging plugins than actually playing Minecraft**
 
-## 🌏 Discord:
-[![Discord]([https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white](https://lanyard.cnrad.dev/api/1071773133566119976?bg=0e023a&hideDiscrim=true&showDisplayName=true&hideTag=true&theme=dark))](https://discord.spigotrce.xyz)
-
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.spigotrce.xyz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:spigotrce@gmail.com) 
 
